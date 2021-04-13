@@ -22,7 +22,8 @@ If you this response:
         }
     }
 }
-```, you should activate account's email as described ion [register documentation](https://github.com/developerfromjokela/ceepos_api/wiki/Register) step 2.
+```
+, you should activate account's email as described in [register documentation](https://github.com/developerfromjokela/ceepos_api/wiki/Register) step 2.
 
 Valid response:
 ```json
