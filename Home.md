@@ -1,1 +1,3 @@
-Welcome to the ceepos_api wiki!
+Welcome to the Ceepos API wiki!
+
+API Endpoint: `https://mobiilimaksu.cpu.fi:8080/api/`
